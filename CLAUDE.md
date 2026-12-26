@@ -1,5 +1,7 @@
 # Development Instructions
 
+@AGENTS.md
+
 When you generate new code or update existing code, run `just ci` to verify everything passes
 (lint, format, typecheck, test, build). For a quick Rust-only check, use `just rust-lint` and
 `just rust-format`.
